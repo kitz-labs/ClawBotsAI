@@ -22,3 +22,7 @@ Dokumentation & Spezifikationen für AI Kitz **ClawBots**.
 - [openclaw-managed-statusbot](./bots/openclaw-managed-statusbot.md)
 - [openclaw-managed-terminbot](./bots/openclaw-managed-terminbot.md)
 - [openclaw-managed-upsellbot](./bots/openclaw-managed-upsellbot.md)
+
+## Weiterführende Informationen
+
+Die [KITZLABS-Übersicht zu KI-Agenten für Unternehmen](https://kitzlabs.ai/ki-agenten-fuer-unternehmen.html) erläutert typische Einsatzbereiche, Integrationen und kontrollierte Automatisierungsabläufe für Unternehmen.
